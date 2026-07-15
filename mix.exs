@@ -38,7 +38,7 @@ defmodule StarlingBank.MixProject do
 
   defp deps do
     [
-      {:jason, "~> 1.4.4", override: true},
+      {:jason, "~> 1.4.4"},
       {:telemetry, "~> 1.2"},
       {:credo, "~> 1.7.7", only: [:dev, :test], runtime: false},
       {:bunt, "~> 1.0", only: [:dev, :test], runtime: false, override: true},
