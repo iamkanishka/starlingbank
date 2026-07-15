@@ -2,7 +2,7 @@ defmodule StarlingBank.MixProject do
   use Mix.Project
 
   @version "1.0.0"
-  @source_url "https://github.com/iamkanishka/starling_bank"
+  @source_url "https://github.com/iamkanishka/starlingbank"
 
   def project do
     [
